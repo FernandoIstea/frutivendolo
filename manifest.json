@@ -10,17 +10,17 @@
     "description": "Aplicación de Ecommerce modelo para la materia PWA.",
     "icons": [
         {
-            "src": "/images/fruit-64.png",
+            "src": "/frutivendolo/images/fruit-64.png",
             "type": "image/png",
             "sizes": "64x64"
         },
         {
-            "src": "/images/fruit-144.png",
+            "src": "/frutivendolo/images/fruit-144.png",
             "type": "image/png",
             "sizes": "144x144"
         },
         {
-            "src": "/images/fruit-256.png",
+            "src": "/frutivendolo/images/fruit-256.png",
             "type": "image/png",
             "sizes": "256x256"
         }
