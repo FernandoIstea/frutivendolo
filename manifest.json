@@ -1,10 +1,10 @@
 {
     "short_name": "Frutivendo",
     "name": "Frutivendolo",
-    "start_url": "/",
+    "start_url": "/frutivendolo/",
     "background_color": "#3367D6",
     "display": "standalone",
-    "scope": "/",
+    "scope": "/frutivendolo/",
     "theme_color": "#3367D6",
     "orientation": "portrait",
     "description": "Aplicación de Ecommerce modelo para la materia PWA.",
